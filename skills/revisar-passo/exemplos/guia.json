@@ -1,0 +1,7 @@
+{
+  "v": 1, "id": "campanha", "rev": 2, "titulo": "Encontrar a arte da campanha",
+  "etapas": [
+    { "id": "p1", "instrucao": "Abra o programa de arquivos.", "resultado": "Você vê a lista de pastas." },
+    { "id": "p2", "instrucao": "Abra a pasta de sempre.", "resultado": "Você encontra a versão aprovada da arte.", "dica": "Campanhas 2026" }
+  ]
+}

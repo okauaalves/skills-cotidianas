@@ -1,0 +1,9 @@
+{
+  "v": 1, "sessao": "s1", "guia": "campanha", "rev": 2,
+  "eventos": [
+    { "id": "e1", "passo": "p1", "tipo": "consegui" },
+    { "id": "e2", "passo": "p2", "tipo": "travei", "motivo": "local" },
+    { "id": "e3", "passo": "p2", "tipo": "dica" },
+    { "id": "e4", "passo": "p2", "tipo": "consegui" }
+  ]
+}

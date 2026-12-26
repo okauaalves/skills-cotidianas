@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "snapshot": "3f2a9c10",
+  "copia": "copiado",
+  "verificacao_repositorio": "ok",
+  "amostras": [{ "arquivo": "contratos/modelo-ficticio.docx", "resultado": "igual" }],
+  "pasta_teste": "/tmp/restauracao-exemplo",
+  "estado": "amostra_restaurada",
+  "alcance": "1 arquivo(s) testado(s). O restante não foi restaurado neste teste."
+}

@@ -1,0 +1,7 @@
+{
+  "v": 1, "id": "agenda-exemplo", "rev": 1, "titulo": "Abrir a demonstração da Agenda Exemplo",
+  "etapas": [
+    { "id": "p1", "instrucao": "Na pasta do projeto, rode npm install.", "resultado": "O terminal volta sem mensagem de erro." },
+    { "id": "p2", "instrucao": "Rode npm run dev e abra o endereço que aparecer.", "resultado": "Você vê a tela de exemplo com três compromissos.", "dica": "O endereço aparece ao lado da palavra Local." }
+  ]
+}

@@ -1,0 +1,4 @@
+Cliente: Pessoa Exemplo
+Contato: pessoa@example.com
+CPF: 529.982.247-25
+Pedido 12345678900 enviado em 03/12/2026
